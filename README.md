@@ -1,6 +1,6 @@
 # Сахобиддинов Сирожиддин
 
-**Flutter / Dart Developer** · Python · Web Development
+**Flutter/Dart & Python Developer | Mobile & Web Applications | IT Infrastructure | Smart Automation**
 
 Разрабатываю мобильные приложения на Flutter и Dart. Также работаю с Python и веб-технологиями. Есть опыт в UX/UI, тестировании, IT-интеграции и сетевой инфраструктуре. Ищу возможность развиваться как разработчик и участвовать в создании реальных продуктов.
 
